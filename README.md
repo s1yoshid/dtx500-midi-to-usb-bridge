@@ -41,7 +41,3 @@ The DIN MIDI RX buffer is expanded past the Teensy 4 core's 64-byte default via 
 3. **Tools > Board**: Teensy 4.0
 4. **Tools > USB Type**: MIDI (or "Serial + MIDI" if you want raw-byte debug logging over the Serial Monitor — plain MIDI-only will silently discard any `Serial.print()` output)
 5. Upload
-
-## License
-
-*(Add a license here — MIT is a common permissive choice for hobby/portfolio projects like this one.)*
