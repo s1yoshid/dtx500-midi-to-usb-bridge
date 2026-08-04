@@ -2,7 +2,7 @@
 
 Opto-isolated DIN MIDI to USB bridge for a Yamaha DTX500 drum module, built around a Teensy 4.0. Built to replace a noisy, unreliable off-the-shelf MIDI-to-USB cable.
 
-Full write-up, including the circuit design reasoning and a debugging story involving a buffer bug: *(blog post link coming soon)*
+Full write-up, including the circuit design reasoning and a debugging story involving a buffer bug: [blog post](https://shuuyoshi.vercel.app/#post-midi-to-usb-bridge)
 
 ## Hardware
 
